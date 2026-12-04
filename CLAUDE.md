@@ -18,3 +18,6 @@ Linktree 처럼 내 모든 링크를 한 페이지에 모아두고 하나의 URL
 -컴포넌트는 src/components/ 아래에 작성 
 -환경변수는 .env.local 에 저장
 -모바일 우선 반응형 디자인
+
+## 진행 상황
+@PROGRESS.md
